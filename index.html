@@ -3,9 +3,31 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Leftover Wisdom</title>
-<meta name="description" content="Leftover Wisdom - funny T-shirts, hoodies and mugs. Dry humor for people who&#x27;ve seen it all.">
-<link rel="alternate" hreflang="cs" href="cs/">
+<title>Leftover Wisdom - Funny T-Shirts, Hoodies &amp; Mugs</title>
+<meta name="description" content="Funny T-shirts, hoodies and mugs with dry humor about lazy days, work, marriage, truckers and life after fifty. Original designs by Petr from the Czech Republic.">
+<link rel="canonical" href="https://leftoverwisdom.com/">
+<link rel="alternate" hreflang="en" href="https://leftoverwisdom.com/">
+<link rel="alternate" hreflang="cs" href="https://leftoverwisdom.com/cs/">
+<link rel="alternate" hreflang="x-default" href="https://leftoverwisdom.com/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#121110">
+<meta name="author" content="Petr">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Leftover Wisdom">
+<meta property="og:title" content="Leftover Wisdom - Funny T-Shirts, Hoodies &amp; Mugs">
+<meta property="og:description" content="Funny T-shirts, hoodies and mugs with dry humor about lazy days, work, marriage, truckers and life after fifty. Original designs by Petr from the Czech Republic.">
+<meta property="og:url" content="https://leftoverwisdom.com/">
+<meta property="og:image" content="https://leftoverwisdom.com/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Hammock Skeleton: I know how. I can. I just don&#x27;t want to.">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="cs_CZ">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://leftoverwisdom.com/#org", "name": "Leftover Wisdom", "url": "https://leftoverwisdom.com/", "logo": "https://leftoverwisdom.com/apple-touch-icon.png", "founder": {"@type": "Person", "name": "Petr"}}, {"@type": "WebSite", "@id": "https://leftoverwisdom.com/#site", "name": "Leftover Wisdom", "url": "https://leftoverwisdom.com/", "inLanguage": ["en", "cs"], "publisher": {"@id": "https://leftoverwisdom.com/#org"}}, {"@type": "WebPage", "url": "https://leftoverwisdom.com/", "name": "Leftover Wisdom - Funny T-Shirts, Hoodies & Mugs", "description": "Funny T-shirts, hoodies and mugs with dry humor about lazy days, work, marriage, truckers and life after fifty. Original designs by Petr from the Czech Republic.", "inLanguage": "en", "isPartOf": {"@id": "https://leftoverwisdom.com/#site"}, "primaryImageOfPage": "https://leftoverwisdom.com/og.jpg"}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
@@ -47,7 +69,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px
 .btn{display:inline-block;background:var(--red);color:#fff;text-decoration:none;font:600 16px/1 "Source Sans 3",sans-serif;padding:15px 22px;border-radius:4px}
 .btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 .hero figure{margin:0;cursor:zoom-in}
-.hero img{width:100%;display:block;border-radius:6px;box-shadow:0 24px 50px rgb(0 0 0/.35);max-height:78vh;object-fit:cover}
+.hero img{width:100%;height:auto;display:block;border-radius:6px;box-shadow:0 24px 50px rgb(0 0 0/.35);max-height:78vh;object-fit:cover}
 .sec-title{font-size:clamp(30px,3.6vw,44px);margin:0 0 8px}
 .sec-sub{color:var(--muted);margin:0 0 26px;max-width:60ch}
 .chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
@@ -58,7 +80,8 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px
 .card{background:var(--card);border-radius:6px;overflow:hidden;display:flex;flex-direction:column;border:1px solid var(--line)}
 .card button{border:0;padding:0;background:none;cursor:zoom-in;display:block}
 .card button:focus-visible{outline:3px solid var(--red);outline-offset:-3px}
-.card img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;transition:transform .35s ease}
+.card[hidden]{display:none}
+.card img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;transition:transform .35s ease}
 .card button:hover img{transform:scale(1.03)}
 .card .body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
 .card .col{font-size:13px;color:var(--red);font-weight:600}
@@ -111,7 +134,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
       <p>Shirts, hoodies and mugs with jokes from a guy who&#x27;s been around the block. Cops, truckers, bikers, marriage and life after fifty - told with a straight face.</p>
       <a class="btn" href="#collection">See the collection</a>
     </div>
-    <figure><img src="img/01-kostlivec.jpg" alt="The Hammock Skeleton: I know how. I can. I just don&#x27;t want to."></figure>
+    <figure><img src="img/01-kostlivec.jpg" alt="The Hammock Skeleton: I know how. I can. I just don&#x27;t want to." width="1400" height="700" fetchpriority="high"></figure>
   </div>
 </header>
 
@@ -119,14 +142,14 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
   <div class="wrap">
     <h2 class="head sec-title">The collection</h2>
     <p class="sec-sub">Designs on T-shirts, hoodies and mugs. Click any design to see it larger.</p>
-    <div class="chips" id="chips" role="group" aria-label="Filter by collection"></div>
-    <div class="grid" id="grid"></div>
+    <div class="chips" id="chips" role="group" aria-label="Filter by collection"><button class="chip" aria-pressed="true" data-c="All">All</button><button class="chip" aria-pressed="false" data-c="Lazy Days">Lazy Days</button><button class="chip" aria-pressed="false" data-c="Work &amp; Paycheck">Work &amp; Paycheck</button><button class="chip" aria-pressed="false" data-c="Marriage">Marriage</button><button class="chip" aria-pressed="false" data-c="On the Road">On the Road</button><button class="chip" aria-pressed="false" data-c="Bathroom Humor">Bathroom Humor</button></div>
+    <div class="grid" id="grid"><article class="card" data-c="Lazy Days" data-i="0"><button data-s="0" aria-label="Enlarge: The Hammock Skeleton"><img loading="lazy" src="img/t/01-kostlivec.jpg" width="600" height="400" alt="The Hammock Skeleton: I know how. I can. I just don&#x27;t want to."></button><div class="body"><span class="col">Lazy Days</span><h3>The Hammock Skeleton</h3><p>He knows how. He can. He just doesn&#x27;t want to. A skeleton in a backwards cap and shades kicks back in a hammock and makes his position perfectly clear. For anyone who knows that resting is a full-time job.</p><div class="tags"><span>T-shirt</span><span>Hoodie</span></div></div></article><article class="card" data-c="Lazy Days" data-i="1"><button data-s="1" aria-label="Enlarge: The Bed Champion"><img loading="lazy" src="img/t/03-postel.jpg" width="600" height="400" alt="The Bed Champion: I&#x27;m amazing in bed. I can stay there all day."></button><div class="body"><span class="col">Lazy Days</span><h3>The Bed Champion</h3><p>I&#x27;m amazing in bed - I can stay there all day. A happy sleeper under the covers and an alarm clock reading 2:30 PM. For everyone who treats sleeping in as a competitive sport. Admit it - that&#x27;s not what you thought at first.</p><div class="tags"><span>T-shirt</span><span>Hoodie</span><span>Mug</span></div></div></article><article class="card" data-c="Lazy Days" data-i="2"><button data-s="2" aria-label="Enlarge: The Water Plan"><img loading="lazy" src="img/t/04-voda.jpg" width="600" height="400" alt="The Water Plan: Don&#x27;t feel like doing anything? Drink water. (At least you&#x27;ll have to pee.)"></button><div class="body"><span class="col">Lazy Days</span><h3>The Water Plan</h3><p>Don&#x27;t feel like doing anything? Drink water. At least you&#x27;ll have to pee. A smiling glass of water, a thumbs-up and a toilet on standby. The simplest motivation plan in the world.</p><div class="tags"><span>T-shirt</span><span>Hoodie</span><span>Mug</span></div></div></article><article class="card" data-c="Work &amp; Paycheck" data-i="3"><button data-s="3" aria-label="Enlarge: The Busy Day"><img loading="lazy" src="img/t/05-prace.jpg" width="600" height="400" alt="The Busy Day: I have so much work today, I probably won&#x27;t get around to it."></button><div class="body"><span class="col">Work &amp; Paycheck</span><h3>The Busy Day</h3><p>I have so much work today, I probably won&#x27;t get around to it. The steaming cup of coffee in the middle says it all. For anyone whose to-do list is long and whose coffee break is longer.</p><div class="tags"><span>T-shirt</span><span>Hoodie</span><span>Mug</span></div></div></article><article class="card" data-c="Work &amp; Paycheck" data-i="4"><button data-s="4" aria-label="Enlarge: The Paycheck Joke"><img loading="lazy" src="img/t/06-vyplata.jpg" width="600" height="400" alt="The Paycheck Joke: My paycheck is proof that my boss has a sense of humor."></button><div class="body"><span class="col">Work &amp; Paycheck</span><h3>The Paycheck Joke</h3><p>My paycheck is proof that my boss has a sense of humor. The letter &quot;o&quot; is replaced by a coin with a straight face. For anyone who has to laugh at their paycheck so they don&#x27;t cry.</p><div class="tags"><span>T-shirt</span><span>Hoodie</span><span>Mug</span></div></div></article><article class="card" data-c="Marriage" data-i="5"><button data-s="5" aria-label="Enlarge: The Angry Woman"><img loading="lazy" src="img/t/07-zena.jpg" width="600" height="400" alt="The Angry Woman: Behind every angry woman is a man who has no idea what he did wrong."></button><div class="body"><span class="col">Marriage</span><h3>The Angry Woman</h3><p>Behind every angry woman is a man who has no idea what he did wrong. 1950s-style artwork: a woman with crossed arms and a clueless husband with a question mark. A truth every husband knows - and every wife will laugh at.</p><div class="tags"><span>T-shirt</span><span>Hoodie</span><span>Mug</span></div></div></article><article class="card" data-c="Marriage" data-i="6"><button data-s="6" aria-label="Enlarge: The Team Player"><img loading="lazy" src="img/t/08-tym.jpg" width="600" height="400" alt="The Team Player: Marriage is teamwork. One makes the decisions. The other doesn&#x27;t know he&#x27;s on the team."></button><div class="body"><span class="col">Marriage</span><h3>The Team Player</h3><p>Marriage is teamwork. One makes the decisions. The other doesn&#x27;t know he&#x27;s on the team. Lettering in classic varsity jersey style. For every couple where it&#x27;s clear who the captain is.</p><div class="tags"><span>T-shirt</span><span>Hoodie</span><span>Mug</span></div></div></article><article class="card" data-c="On the Road" data-i="7"><button data-s="7" aria-label="Enlarge: The Long Haul"><img loading="lazy" src="img/t/09-kamion.jpg" width="600" height="400" alt="The Long Haul: My bed is six feet from my steering wheel. Still miles from home."></button><div class="body"><span class="col">On the Road</span><h3>The Long Haul</h3><p>My bed is six feet from my steering wheel. Still miles from home. A retro badge with a big rig on the open road at sunset. For truckers and the families who know what waiting feels like.</p><div class="tags"><span>T-shirt</span><span>Hoodie</span><span>Mug</span></div></div></article><article class="card" data-c="Bathroom Humor" data-i="8"><button data-s="8" aria-label="Enlarge: The Loyal Roll"><img loading="lazy" src="img/t/02-role.jpg" width="600" height="400" alt="The Loyal Roll: I&#x27;ve got your behind."></button><div class="body"><span class="col">Bathroom Humor</span><h3>The Loyal Roll</h3><p>A winking roll of toilet paper that&#x27;s got your back - well, your behind - in every situation. A cheeky pun for friends, coworkers and family. The gift that never offends, it just makes people laugh.</p><div class="tags"><span>T-shirt</span><span>Hoodie</span><span>Mug</span></div></div></article></div>
   </div>
 </section>
 
 <section class="band about" id="about">
   <div class="wrap">
-    <img src="img/petr.jpg" alt="Petr" loading="lazy">
+    <img src="img/petr.jpg" alt="Petr, the guy behind Leftover Wisdom" width="800" height="800" loading="lazy">
     <div>
       <h2 class="head sec-title">About</h2>
       <p>I&#x27;m Petr. I&#x27;m originally from Prague, but I love the quiet of a small village, so I live in one with about 1,300 people in the Czech Republic. I served in the police and worked my way up to senior inspector. I&#x27;ve driven trucks across Europe and Britain, driven buses and worked as a handyman. I raced motorcycles a long time ago, and I still ride. I&#x27;m left-handed, and somewhere along the way I kept my sense of humor - that&#x27;s the leftover wisdom. Some of the jokes I came up with myself, others I picked up along the way. I turn all of them into my own artwork. No borrowed brands, characters or famous names.</p>
@@ -160,10 +183,11 @@ const D={"cols": ["All", "Lazy Days", "Work & Paycheck", "Marriage", "On the Roa
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const chips=document.getElementById('chips'),grid=document.getElementById('grid');
 let filter=D.cols[0],shown=D.items;
-chips.innerHTML=D.cols.map((c,i)=>`<button class="chip" aria-pressed="${i===0}" data-c="${esc(c)}">${esc(c)}</button>`).join('');
+const cards=[...grid.children];
 const render=()=>{
-  shown=filter===D.cols[0]?D.items:D.items.filter(x=>x.c===filter);
-  grid.innerHTML=shown.map((x,i)=>`<article class="card"><button data-s="${i}" aria-label="${esc(D.enl)}: ${esc(x.n)}"><img loading="lazy" src="${D.img}${x.f}.jpg" alt="${esc(x.n)}: ${esc(x.a)}"></button><div class="body"><span class="col">${esc(x.c)}</span><h3>${esc(x.n)}</h3><p>${esc(x.d)}</p><div class="tags">${x.p.map(p=>`<span>${esc(p)}</span>`).join('')}</div></div></article>`).join('');
+  cards.forEach(c=>{c.hidden=!(filter===D.cols[0]||c.dataset.c===filter)});
+  shown=cards.filter(c=>!c.hidden).map(c=>D.items[+c.dataset.i]);
+  let k=0;cards.forEach(c=>{if(!c.hidden)c.querySelector('[data-s]').dataset.s=k++});
 };
 render();
 chips.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;filter=b.dataset.c;chips.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c===b));render()});

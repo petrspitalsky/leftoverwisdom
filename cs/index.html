@@ -4,8 +4,30 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Leftover Wisdom - vtipná trička, mikiny a hrnky</title>
-<meta name="description" content="Leftover Wisdom - vtipná trička, mikiny a hrnky. Suchý humor pro lidi, co už všechno zažili.">
-<link rel="alternate" hreflang="en" href="../">
+<meta name="description" content="Vtipná trička, mikiny a hrnky se suchým humorem o lenošení, práci, manželství, kamioňácích a životě po padesátce. Původní motivy od Petra z Česka.">
+<link rel="canonical" href="https://leftoverwisdom.com/cs/">
+<link rel="alternate" hreflang="en" href="https://leftoverwisdom.com/">
+<link rel="alternate" hreflang="cs" href="https://leftoverwisdom.com/cs/">
+<link rel="alternate" hreflang="x-default" href="https://leftoverwisdom.com/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#121110">
+<meta name="author" content="Petr">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Leftover Wisdom">
+<meta property="og:title" content="Leftover Wisdom - vtipná trička, mikiny a hrnky">
+<meta property="og:description" content="Vtipná trička, mikiny a hrnky se suchým humorem o lenošení, práci, manželství, kamioňácích a životě po padesátce. Původní motivy od Petra z Česka.">
+<meta property="og:url" content="https://leftoverwisdom.com/cs/">
+<meta property="og:image" content="https://leftoverwisdom.com/og-cs.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Kostlivec v houpací síti: Umím, můžu. Ale prostě se mi nechce.">
+<meta property="og:locale" content="cs_CZ">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://leftoverwisdom.com/#org", "name": "Leftover Wisdom", "url": "https://leftoverwisdom.com/", "logo": "https://leftoverwisdom.com/apple-touch-icon.png", "founder": {"@type": "Person", "name": "Petr"}}, {"@type": "WebSite", "@id": "https://leftoverwisdom.com/#site", "name": "Leftover Wisdom", "url": "https://leftoverwisdom.com/", "inLanguage": ["en", "cs"], "publisher": {"@id": "https://leftoverwisdom.com/#org"}}, {"@type": "WebPage", "url": "https://leftoverwisdom.com/cs/", "name": "Leftover Wisdom - vtipná trička, mikiny a hrnky", "description": "Vtipná trička, mikiny a hrnky se suchým humorem o lenošení, práci, manželství, kamioňácích a životě po padesátce. Původní motivy od Petra z Česka.", "inLanguage": "cs", "isPartOf": {"@id": "https://leftoverwisdom.com/#site"}, "primaryImageOfPage": "https://leftoverwisdom.com/og-cs.jpg"}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
@@ -47,7 +69,7 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px
 .btn{display:inline-block;background:var(--red);color:#fff;text-decoration:none;font:600 16px/1 "Source Sans 3",sans-serif;padding:15px 22px;border-radius:4px}
 .btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 .hero figure{margin:0;cursor:zoom-in}
-.hero img{width:100%;display:block;border-radius:6px;box-shadow:0 24px 50px rgb(0 0 0/.35);max-height:78vh;object-fit:cover}
+.hero img{width:100%;height:auto;display:block;border-radius:6px;box-shadow:0 24px 50px rgb(0 0 0/.35);max-height:78vh;object-fit:cover}
 .sec-title{font-size:clamp(30px,3.6vw,44px);margin:0 0 8px}
 .sec-sub{color:var(--muted);margin:0 0 26px;max-width:60ch}
 .chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
@@ -58,7 +80,8 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px
 .card{background:var(--card);border-radius:6px;overflow:hidden;display:flex;flex-direction:column;border:1px solid var(--line)}
 .card button{border:0;padding:0;background:none;cursor:zoom-in;display:block}
 .card button:focus-visible{outline:3px solid var(--red);outline-offset:-3px}
-.card img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;transition:transform .35s ease}
+.card[hidden]{display:none}
+.card img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;transition:transform .35s ease}
 .card button:hover img{transform:scale(1.03)}
 .card .body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
 .card .col{font-size:13px;color:var(--red);font-weight:600}
@@ -111,7 +134,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
       <p>Trička, mikiny a hrnky s vtipy od chlapa, co už toho hodně zažil. Policajti, kamioňáci, motorkáři, manželství a život po padesátce - řečeno s vážnou tváří.</p>
       <a class="btn" href="#collection">Prohlédnout kolekci</a>
     </div>
-    <figure><img src="../img/cz/01-kostlivec.jpg" alt="Kostlivec v houpací síti: Umím, můžu. Ale prostě se mi nechce."></figure>
+    <figure><img src="../img/cz/01-kostlivec.jpg" alt="Kostlivec v houpací síti: Umím, můžu. Ale prostě se mi nechce." width="1199" height="1312" fetchpriority="high"></figure>
   </div>
 </header>
 
@@ -119,14 +142,14 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
   <div class="wrap">
     <h2 class="head sec-title">Kolekce</h2>
     <p class="sec-sub">Motivy na trikách, mikinách a hrncích. Kliknutím obrázek zvětšíš.</p>
-    <div class="chips" id="chips" role="group" aria-label="Výběr kolekce"></div>
-    <div class="grid" id="grid"></div>
+    <div class="chips" id="chips" role="group" aria-label="Výběr kolekce"><button class="chip" aria-pressed="true" data-c="Vše">Vše</button><button class="chip" aria-pressed="false" data-c="Líné dny">Líné dny</button><button class="chip" aria-pressed="false" data-c="Práce a výplata">Práce a výplata</button><button class="chip" aria-pressed="false" data-c="Manželství">Manželství</button><button class="chip" aria-pressed="false" data-c="Na cestě">Na cestě</button><button class="chip" aria-pressed="false" data-c="Záchodový humor">Záchodový humor</button></div>
+    <div class="grid" id="grid"><article class="card" data-c="Líné dny" data-i="0"><button data-s="0" aria-label="Zvětšit: Kostlivec v houpací síti"><img loading="lazy" src="../img/cz/t/01-kostlivec.jpg" width="600" height="400" alt="Kostlivec v houpací síti: Umím, můžu. Ale prostě se mi nechce."></button><div class="body"><span class="col">Líné dny</span><h3>Kostlivec v houpací síti</h3><p>Umí to, zvládl by to, ale prostě se mu nechce. Kostlivec v kšiltovce a slunečních brýlích se rozvaluje v houpací síti a dává světu jasně najevo svůj postoj. Pro každého, kdo ví, že odpočinek je taky práce.</p><div class="tags"><span>Tričko</span><span>Mikina</span></div></div></article><article class="card" data-c="Líné dny" data-i="1"><button data-s="1" aria-label="Zvětšit: Šampion v posteli"><img loading="lazy" src="../img/cz/t/03-postel.jpg" width="600" height="400" alt="Šampion v posteli: Jsem úžasný v posteli. Vydržím v ní celý den."></button><div class="body"><span class="col">Líné dny</span><h3>Šampion v posteli</h3><p>Jsem úžasný v posteli - vydržím v ní celý den. Spokojený spáč pod peřinou a budík ukazující půl třetí odpoledne. Pro všechny, kdo berou víkendové vyspávání jako sport. Přiznej se, napadlo tě nejdřív něco jiného.</p><div class="tags"><span>Tričko</span><span>Mikina</span><span>Hrnek</span></div></div></article><article class="card" data-c="Líné dny" data-i="2"><button data-s="2" aria-label="Zvětšit: Plán s vodou"><img loading="lazy" src="../img/cz/t/04-voda.jpg" width="600" height="400" alt="Plán s vodou: Když se ti nechce nic dělat, pij vodu. (Pak se ti bude chtít aspoň čůrat.)"></button><div class="body"><span class="col">Líné dny</span><h3>Plán s vodou</h3><p>Když se ti nechce nic dělat, pij vodu. Pak se ti bude chtít aspoň čůrat. Usměvavá sklenice vody, palec nahoru a záchod v záloze. Nejjednodušší motivační plán na světě.</p><div class="tags"><span>Tričko</span><span>Mikina</span><span>Hrnek</span></div></div></article><article class="card" data-c="Práce a výplata" data-i="3"><button data-s="3" aria-label="Zvětšit: Rušný den"><img loading="lazy" src="../img/cz/t/05-prace.jpg" width="600" height="400" alt="Rušný den: Dnes mám tolik práce, že se k ní asi nedostanu."></button><div class="body"><span class="col">Práce a výplata</span><h3>Rušný den</h3><p>Dnes mám tolik práce, že se k ní asi nedostanu. Šálek kávy uprostřed říká všechno. Pro každého, kdo má dlouhý seznam úkolů a ještě delší přestávku na kafe.</p><div class="tags"><span>Tričko</span><span>Mikina</span><span>Hrnek</span></div></div></article><article class="card" data-c="Práce a výplata" data-i="4"><button data-s="4" aria-label="Zvětšit: Vtip s výplatou"><img loading="lazy" src="../img/cz/t/06-vyplata.jpg" width="600" height="400" alt="Vtip s výplatou: Výplata je důkaz toho, že i šéf má smysl pro humor."></button><div class="body"><span class="col">Práce a výplata</span><h3>Vtip s výplatou</h3><p>Výplata je důkaz toho, že i šéf má smysl pro humor. Místo písmena „o“ se usmívá smajlík. Pro každého, kdo se nad výplatou musí smát, aby nebrečel.</p><div class="tags"><span>Tričko</span><span>Mikina</span><span>Hrnek</span></div></div></article><article class="card" data-c="Manželství" data-i="5"><button data-s="5" aria-label="Zvětšit: Naštvaná žena"><img loading="lazy" src="../img/cz/t/07-zena.jpg" width="600" height="400" alt="Naštvaná žena: Za každou naštvanou ženou stojí muž, který netuší, co udělal špatně."></button><div class="body"><span class="col">Manželství</span><h3>Naštvaná žena</h3><p>Za každou naštvanou ženou stojí muž, který netuší, co udělal špatně. Kresba ve stylu reklam z 50. let: žena se založenýma rukama a bezradný manžel s otazníkem. Pravda, kterou zná každý manžel - a každá manželka se u ní zasměje.</p><div class="tags"><span>Tričko</span><span>Mikina</span><span>Hrnek</span></div></div></article><article class="card" data-c="Manželství" data-i="6"><button data-s="6" aria-label="Zvětšit: Týmový hráč"><img loading="lazy" src="../img/cz/t/08-tym.jpg" width="600" height="400" alt="Týmový hráč: Manželství je týmová práce. Jeden rozhoduje a druhý neví, že je v týmu."></button><div class="body"><span class="col">Manželství</span><h3>Týmový hráč</h3><p>Manželství je týmová práce. Jeden rozhoduje a druhý neví, že je v týmu. Písmo ve stylu amerických univerzitních dresů. Pro každý pár, kde je jasné, kdo je kapitán.</p><div class="tags"><span>Tričko</span><span>Mikina</span><span>Hrnek</span></div></div></article><article class="card" data-c="Na cestě" data-i="7"><button data-s="7" aria-label="Zvětšit: Dlouhá trasa"><img loading="lazy" src="../img/cz/t/09-kamion.jpg" width="600" height="400" alt="Dlouhá trasa: Mám postel dva metry od pracoviště. A stejně jsem pořád daleko od domova."></button><div class="body"><span class="col">Na cestě</span><h3>Dlouhá trasa</h3><p>Mám postel dva metry od pracoviště. A stejně jsem pořád daleko od domova. Retro odznak s kamionem na silnici při západu slunce. Pro kamioňáky a jejich rodiny, které vědí, co znamená čekat.</p><div class="tags"><span>Tričko</span><span>Mikina</span><span>Hrnek</span></div></div></article><article class="card" data-c="Záchodový humor" data-i="8"><button data-s="8" aria-label="Zvětšit: Věrná role"><img loading="lazy" src="../img/cz/t/02-role.jpg" width="600" height="400" alt="Věrná role: Jsem pro každou prdel."></button><div class="body"><span class="col">Záchodový humor</span><h3>Věrná role</h3><p>Mrkající role toaletního papíru, která tě podrží v každé situaci. Vtipná slovní hříčka pro kamarády, kolegy i rodinu. Dárek, který nikdy neurazí, jen pobaví.</p><div class="tags"><span>Tričko</span><span>Mikina</span><span>Hrnek</span></div></div></article></div>
   </div>
 </section>
 
 <section class="band about" id="about">
   <div class="wrap">
-    <img src="../img/petr.jpg" alt="Petr" loading="lazy">
+    <img src="../img/petr.jpg" alt="Petr, autor Leftover Wisdom" width="800" height="800" loading="lazy">
     <div>
       <h2 class="head sec-title">O mně</h2>
       <p>Jmenuju se Petr. Pocházím z Prahy, ale miluju klid malé obce, a tak žiju ve vesnici s asi 1 300 obyvateli v České republice. U policie jsem to dotáhl na vrchního komisaře. Jezdil jsem s kamionem po Evropě a Británii, řídil autobus a dělal hodinového manžela. Kdysi dávno jsem závodil na motorce a jezdím dodnes. Jsem levák a někde cestou mi zůstal smysl pro humor - to je ta zbylá moudrost. Některé vtipy jsem si vymyslel, jiné mi cestou utkvěly v hlavě. Všechny převádím do vlastních obrázků. Žádné cizí značky, postavy ani slavná jména.</p>
@@ -160,10 +183,11 @@ const D={"cols": ["Vše", "Líné dny", "Práce a výplata", "Manželství", "Na
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const chips=document.getElementById('chips'),grid=document.getElementById('grid');
 let filter=D.cols[0],shown=D.items;
-chips.innerHTML=D.cols.map((c,i)=>`<button class="chip" aria-pressed="${i===0}" data-c="${esc(c)}">${esc(c)}</button>`).join('');
+const cards=[...grid.children];
 const render=()=>{
-  shown=filter===D.cols[0]?D.items:D.items.filter(x=>x.c===filter);
-  grid.innerHTML=shown.map((x,i)=>`<article class="card"><button data-s="${i}" aria-label="${esc(D.enl)}: ${esc(x.n)}"><img loading="lazy" src="${D.img}${x.f}.jpg" alt="${esc(x.n)}: ${esc(x.a)}"></button><div class="body"><span class="col">${esc(x.c)}</span><h3>${esc(x.n)}</h3><p>${esc(x.d)}</p><div class="tags">${x.p.map(p=>`<span>${esc(p)}</span>`).join('')}</div></div></article>`).join('');
+  cards.forEach(c=>{c.hidden=!(filter===D.cols[0]||c.dataset.c===filter)});
+  shown=cards.filter(c=>!c.hidden).map(c=>D.items[+c.dataset.i]);
+  let k=0;cards.forEach(c=>{if(!c.hidden)c.querySelector('[data-s]').dataset.s=k++});
 };
 render();
 chips.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;filter=b.dataset.c;chips.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c===b));render()});
